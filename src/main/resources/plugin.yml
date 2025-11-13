@@ -1,0 +1,4 @@
+name: RewardMinecraftPlugin
+version: '2025.4.1'
+main: gg.mctop.plugin.reward
+api-version: '1.18'
